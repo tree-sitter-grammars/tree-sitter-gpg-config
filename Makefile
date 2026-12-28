@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-gpg
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-gpg-config
 VERSION := 0.3.0
+DESCRIPTION := GPG config grammar for tree-sitter
 
 # repository
 SRC_DIR := src
