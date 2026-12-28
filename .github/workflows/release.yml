@@ -1,8 +1,9 @@
-name: Release
+name: Create release
 
 on:
   push:
     tags: ["*"]
+  workflow_dispatch:
 
 concurrency:
   group: ${{github.workflow}}-${{github.ref}}
@@ -14,7 +15,5 @@ permissions:
   attestations: write
 
 jobs:
-  github:
+  release:
     uses: tree-sitter/workflows/.github/workflows/release.yml@main
-    with:
-      attestations: true
