@@ -39,7 +39,7 @@ const value_list = ($, node) =>
     repeat(seq($._space, alias(node, $.value))),
   );
 
-module.exports = grammar({
+export default grammar({
   name: 'gpg',
 
   extras: _ => [],
